@@ -1,0 +1,6 @@
+abilities multi shot
+multiple enemies if score high
+special enemies se health milegi but random movement
+boss that u avoid to survive while its invincible 
+boss ship cylinders break
+planet boss that is in circle but splits to one left one right but has gravity
